@@ -51,11 +51,11 @@ export default function Page() {
           description="Discover a tranquil oasis where luxury meets nature. Your perfect escape awaits amidst serene landscapes and unparalleled comfort."
           background={{ variant: "plain" }}
           testimonials={[
-            { name: "Sarah J.", handle: "@travelfan", testimonial: "An unforgettable experience! The lodge's charm and hospitality exceeded all expectations. Truly a hidden gem.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/handsome-welldressed-arabian-man-smoke-cigar-with-glass-whiskey-balcony-pub_627829-5920.jpg", imageAlt: "Sarah J. testimonial" },
-            { name: "Mark D.", handle: "@globetrotter", testimonial: "From the stunning views to the impeccable service, every moment at Aloe Travel Lodge was pure bliss. Highly recommend!", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/happy-young-man-shows-thumbs-up-takes-selfie-mobile-phone-poses-near-suitcase-blogger-goes_1258-270583.jpg", imageAlt: "Mark D. testimonial" },
-            { name: "Emily R.", handle: "@wanderlust", testimonial: "The rooms are exquisite, the food is divine, and the staff are incredibly welcoming. A truly luxurious retreat.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/young-stylish-hipster-couple-love-walking-playing-with-dog-tropical-beach_285396-988.jpg", imageAlt: "Emily R. testimonial" },
-            { name: "David L.", handle: "@explorer", testimonial: "A perfect blend of adventure and relaxation. The amenities are fantastic, and the natural surroundings are breathtaking.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/smiling-man-sitting-cafe-table-gesturing_1262-1141.jpg", imageAlt: "David L. testimonial" },
-            { name: "Olivia M.", handle: "@vacationer", testimonial: "This lodge is my new happy place. Every detail is thoughtfully crafted for comfort and peace. Can't wait to return!", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/young-female-traveler-enjoying-peace-around-her_23-2148943446.jpg", imageAlt: "Olivia M. testimonial" }
+            { name: "Sarah J.", handle: "@travelfan", testimonial: "An unforgettable experience! The lodge's charm and hospitality exceeded all expectations. Truly a hidden gem.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/handsome-welldressed-arabian-man-smoke-cigar-with-glass-whiskey-balcony-pub_627829-5920.jpg?_wi=1", imageAlt: "Sarah J. testimonial" },
+            { name: "Mark D.", handle: "@globetrotter", testimonial: "From the stunning views to the impeccable service, every moment at Aloe Travel Lodge was pure bliss. Highly recommend!", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/happy-young-man-shows-thumbs-up-takes-selfie-mobile-phone-poses-near-suitcase-blogger-goes_1258-270583.jpg?_wi=1", imageAlt: "Mark D. testimonial" },
+            { name: "Emily R.", handle: "@wanderlust", testimonial: "The rooms are exquisite, the food is divine, and the staff are incredibly welcoming. A truly luxurious retreat.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/young-stylish-hipster-couple-love-walking-playing-with-dog-tropical-beach_285396-988.jpg?_wi=1", imageAlt: "Emily R. testimonial" },
+            { name: "David L.", handle: "@explorer", testimonial: "A perfect blend of adventure and relaxation. The amenities are fantastic, and the natural surroundings are breathtaking.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/smiling-man-sitting-cafe-table-gesturing_1262-1141.jpg?_wi=1", imageAlt: "David L. testimonial" },
+            { name: "Olivia M.", handle: "@vacationer", testimonial: "This lodge is my new happy place. Every detail is thoughtfully crafted for comfort and peace. Can't wait to return!", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/young-female-traveler-enjoying-peace-around-her_23-2148943446.jpg?_wi=1", imageAlt: "Olivia M. testimonial" }
           ]}
           testimonialRotationInterval={5000}
           useInvertedBackground={false}
@@ -66,7 +66,7 @@ export default function Page() {
             { text: "Book Your Stay", href: "#contact" }
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/cozy-streets-small-town-south-spain_72229-532.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/cozy-streets-small-town-south-spain_72229-532.jpg?_wi=1"
           imageAlt="Aloe Travel Lodge exterior at sunset"
           mediaAnimation="opacity"
         />
@@ -121,11 +121,11 @@ export default function Page() {
       <div id="testimonials" data-section="testimonials" className={`${manrope.variable}`}>
         <TestimonialCardTwo
           testimonials={[
-            { id: "1", name: "John P.", role: "Frequent Traveler", testimonial: "Aloe Travel Lodge offers the perfect blend of luxury and tranquility. The staff's attention to detail is truly remarkable!", imageSrc: "http://img.b2bpic.net/free-photo/handsome-welldressed-arabian-man-smoke-cigar-with-glass-whiskey-balcony-pub_627829-5920.jpg", imageAlt: "John P." },
-            { id: "2", name: "Maria K.", role: "Family Vacationer", testimonial: "Our family had an amazing time. The facilities were excellent, and the serene environment made for a truly relaxing holiday.", imageSrc: "http://img.b2bpic.net/free-photo/happy-young-man-shows-thumbs-up-takes-selfie-mobile-phone-poses-near-suitcase-blogger-goes_1258-270583.jpg", imageAlt: "Maria K." },
-            { id: "3", name: "Alex T.", role: "Adventure Seeker", testimonial: "Beyond expectations! The location is stunning, and the lodge provided a fantastic base for exploring the local area.", imageSrc: "http://img.b2bpic.net/free-photo/young-stylish-hipster-couple-love-walking-playing-with-dog-tropical-beach_285396-988.jpg", imageAlt: "Alex T." },
-            { id: "4", name: "Jessica L.", role: "Spa Enthusiast", testimonial: "The spa services were incredible. I felt completely rejuvenated. This is definitely my go-to place for wellness retreats.", imageSrc: "http://img.b2bpic.net/free-photo/smiling-man-sitting-cafe-table-gesturing_1262-1141.jpg", imageAlt: "Jessica L." },
-            { id: "5", name: "Ben S.", role: "Business Traveller", testimonial: "Even on a business trip, Aloe Travel Lodge felt like a vacation. Professional and peaceful, with everything I needed.", imageSrc: "http://img.b2bpic.net/free-photo/young-female-traveler-enjoying-peace-around-her_23-2148943446.jpg", imageAlt: "Ben S." }
+            { id: "1", name: "John P.", role: "Frequent Traveler", testimonial: "Aloe Travel Lodge offers the perfect blend of luxury and tranquility. The staff's attention to detail is truly remarkable!", imageSrc: "http://img.b2bpic.net/free-photo/handsome-welldressed-arabian-man-smoke-cigar-with-glass-whiskey-balcony-pub_627829-5920.jpg?_wi=2", imageAlt: "John P." },
+            { id: "2", name: "Maria K.", role: "Family Vacationer", testimonial: "Our family had an amazing time. The facilities were excellent, and the serene environment made for a truly relaxing holiday.", imageSrc: "http://img.b2bpic.net/free-photo/happy-young-man-shows-thumbs-up-takes-selfie-mobile-phone-poses-near-suitcase-blogger-goes_1258-270583.jpg?_wi=2", imageAlt: "Maria K." },
+            { id: "3", name: "Alex T.", role: "Adventure Seeker", testimonial: "Beyond expectations! The location is stunning, and the lodge provided a fantastic base for exploring the local area.", imageSrc: "http://img.b2bpic.net/free-photo/young-stylish-hipster-couple-love-walking-playing-with-dog-tropical-beach_285396-988.jpg?_wi=2", imageAlt: "Alex T." },
+            { id: "4", name: "Jessica L.", role: "Spa Enthusiast", testimonial: "The spa services were incredible. I felt completely rejuvenated. This is definitely my go-to place for wellness retreats.", imageSrc: "http://img.b2bpic.net/free-photo/smiling-man-sitting-cafe-table-gesturing_1262-1141.jpg?_wi=2", imageAlt: "Jessica L." },
+            { id: "5", name: "Ben S.", role: "Business Traveller", testimonial: "Even on a business trip, Aloe Travel Lodge felt like a vacation. Professional and peaceful, with everything I needed.", imageSrc: "http://img.b2bpic.net/free-photo/young-female-traveler-enjoying-peace-around-her_23-2148943446.jpg?_wi=2", imageAlt: "Ben S." }
           ]}
           animationType="slide-up"
           title="What Our Guests Say"
@@ -178,7 +178,7 @@ export default function Page() {
           ]}
           textarea={{ name: "message", placeholder: "Your Message", rows: 4, required: true }}
           useInvertedBackground={true}
-          imageSrc="http://img.b2bpic.net/free-photo/cozy-streets-small-town-south-spain_72229-532.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/cozy-streets-small-town-south-spain_72229-532.jpg?_wi=2"
           imageAlt="Exterior of Aloe Travel Lodge"
           mediaAnimation="opacity"
           mediaPosition="left"
